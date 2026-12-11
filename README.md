@@ -1,0 +1,1 @@
+CaptionRoom: an accessible collaborative captioning and meeting-notes application with Fastify, React, WebSockets, Yjs, and Postgres.
